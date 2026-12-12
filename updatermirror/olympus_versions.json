@@ -1,5 +1,41 @@
 [
   {
+    "date": "2026-12-12T15:17:05.932575Z",
+    "changelog": "∙ Download dependencies along with mods (can be disabled in Options)",
+    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6066/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
+    "branch": "main",
+    "version": "26.12.12.02",
+    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6066/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
+    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6066/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
+  },
+  {
+    "date": "2026-12-01T22:18:39.1399584Z",
+    "changelog": "∙ The Olympus self-updater now downloads everything before installing, to reduce the risk of partial-update issues\n∙ Fixed a crash in Manage Installed Mods when mod descriptions could not be loaded",
+    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6031/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
+    "branch": "main",
+    "version": "26.12.01.03",
+    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6031/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
+    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6031/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
+  },
+  {
+    "date": "2026-12-01T22:13:33.6207379Z",
+    "changelog": "∙ The Olympus self-updater now downloads everything before installing, to reduce the risk of partial-update issues\n∙ Fixed a crash in Manage Installed Mods when mod descriptions could not be loaded",
+    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6030/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
+    "branch": "windows-init",
+    "version": "26.12.01.02",
+    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6030/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
+    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6030/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
+  },
+  {
+    "date": "2026-12-01T22:06:18.3149395Z",
+    "changelog": "∙ The Olympus self-updater now downloads everything before installing, to reduce the risk of partial-update issues\n∙ Fixed a crash in Manage Installed Mods when mod descriptions could not be loaded",
+    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6029/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
+    "branch": "stable",
+    "version": "26.12.01.01",
+    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6029/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
+    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6029/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
+  },
+  {
     "date": "2026-11-25T22:51:53.2778971Z",
     "changelog": "∙ Fixed a crash in Manage Installed Mods when mod descriptions could not be loaded",
     "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6019/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
@@ -142,32 +178,5 @@
     "version": "26.10.13.01",
     "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5937/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
     "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5937/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
-  },
-  {
-    "date": "2026-10-12T19:09:35.0342603Z",
-    "changelog": "∙ Update LuaJIT on Windows (hoping to fix random crashes...) and macOS",
-    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5935/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
-    "branch": "main",
-    "version": "26.10.12.06",
-    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5935/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
-    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5935/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
-  },
-  {
-    "date": "2026-10-03T09:27:15.6596864Z",
-    "changelog": "∙ Close Download Queue when clearing it if there is nothing left to download",
-    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5921/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
-    "branch": "main",
-    "version": "26.10.03.03",
-    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5921/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
-    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5921/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
-  },
-  {
-    "date": "2026-10-03T09:19:20.4098858Z",
-    "changelog": "∙ Manage Installed Mods: Use same mechanics to retrieve mod descriptions as for names and categories",
-    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5919/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
-    "branch": "main",
-    "version": "26.10.03.01",
-    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5919/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
-    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5919/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
   }
 ]
