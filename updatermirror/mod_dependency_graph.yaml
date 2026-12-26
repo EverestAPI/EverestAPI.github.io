@@ -2648,8 +2648,8 @@
     Version: 1.31.5
   OptionalDependencies: []
 7-7C:
-  URL: https://gamebanana.com/mmdl/1942652
-  MirrorName: '1942652'
+  URL: https://gamebanana.com/mmdl/1953239
+  MirrorName: '1953239'
   Dependencies:
   - Name: CommunalHelper
     Version: 1.25.10
@@ -7707,6 +7707,47 @@ Angel's Nest:
     Version: 1.31.3
   - Name: Spooooky's Asset Pack
     Version: 1.0.9
+  OptionalDependencies: []
+AngelsOfDeath:
+  URL: https://gamebanana.com/mmdl/1955666
+  MirrorName: '1955666'
+  Dependencies:
+  - Name: CherryHelper
+    Version: 1.8.2
+  - Name: CollabUtils2
+    Version: 1.10.14
+  - Name: CommunalHelper
+    Version: 1.25.10
+  - Name: EeveeHelper
+    Version: 1.12.5
+  - Name: Everest
+    Version: 1.6418.0
+  - Name: Everest
+    Version: 1.6314.0
+  - Name: ExtendedVariantMode
+    Version: 0.39.2
+  - Name: FlaglinesAndSuch
+    Version: 1.6.80
+  - Name: FrostHelper
+    Version: 1.79.1
+  - Name: GravityHelper
+    Version: 1.2.28
+  - Name: Kelper
+    Version: 0.6.1
+  - Name: MaxHelpingHand
+    Version: 1.40.10
+  - Name: ShroomHelper
+    Version: 1.2.10
+  - Name: SorbetHelper
+    Version: 1.9.2
+  - Name: Spooooky's Asset Pack
+    Version: 1.0.12
+  - Name: StyleMaskHelper
+    Version: 1.5.1
+  - Name: VivHelper
+    Version: 1.14.10
+  - Name: XaphanHelper
+    Version: 1.0.79
   OptionalDependencies: []
 Angleversario:
   URL: https://gamebanana.com/mmdl/1670369
@@ -15359,8 +15400,8 @@ BrazilianCoffeeAdventure:
     Version: 0.2.2
   OptionalDependencies: []
 BreadHelper:
-  URL: https://gamebanana.com/mmdl/1871872
-  MirrorName: '1871872'
+  URL: https://gamebanana.com/mmdl/1952664
+  MirrorName: '1952664'
   Dependencies:
   - Name: EverestCore
     Version: 1.5935.0
@@ -25044,6 +25085,13 @@ Celeste - Revengeance Mode:
   - Name: SorbetHelper
     Version: 1.0.0
   OptionalDependencies: []
+Celeste B.5 Sides:
+  URL: https://gamebanana.com/mmdl/1640955
+  MirrorName: '1640955'
+  Dependencies:
+  - Name: Everest
+    Version: NoVersion
+  OptionalDependencies: []
 Celeste Binary Calculator:
   URL: https://gamebanana.com/mmdl/496390
   MirrorName: '496390'
@@ -25277,8 +25325,8 @@ CelesteArcade:
     Version: 1.0.0
   OptionalDependencies: []
 CelesteAutoRecord:
-  URL: https://gamebanana.com/mmdl/1941832
-  MirrorName: '1941832'
+  URL: https://gamebanana.com/mmdl/1955251
+  MirrorName: '1955251'
   Dependencies:
   - Name: Everest
     Version: 1.5901.0
@@ -25827,9 +25875,13 @@ CelesteV1410TraditionalChineseTranslation:
     Version: 1.4.2
   OptionalDependencies: []
 CelesteWithTheo:
-  URL: https://gamebanana.com/mmdl/1900878
-  MirrorName: '1900878'
+  URL: https://gamebanana.com/mmdl/1953047
+  MirrorName: '1953047'
   Dependencies:
+  - Name: AdventureHelper
+    Version: 1.6.0
+  - Name: BounceHelper
+    Version: 1.14.1
   - Name: CollabUtils2
     Version: 1.10.14
   - Name: CommunalHelper
@@ -25852,8 +25904,20 @@ CelesteWithTheo:
     Version: 1.1.1.0
   - Name: PrismaticHelper
     Version: 1.12.0
+  - Name: ScugHelper
+    Version: 2.53.4
+  - Name: ShroomHelper
+    Version: 1.2.10
+  - Name: TypoHelper
+    Version: 1.4.0
   - Name: VivHelper
     Version: 1.14.10
+  - Name: VortexHelper
+    Version: 1.2.19
+  - Name: bitsbolts
+    Version: 1.4.4
+  - Name: minecirehelper
+    Version: 1.0.0
   OptionalDependencies: []
 Celeste_Hebrew:
   URL: https://gamebanana.com/mmdl/1134058
@@ -37894,6 +37958,13 @@ DoNotFreezeUp:
   - Name: bitsbolts
     Version: 1.4.4
   OptionalDependencies: []
+DodecaHelper:
+  URL: https://gamebanana.com/mmdl/1955759
+  MirrorName: '1955759'
+  Dependencies:
+  - Name: Everest
+    Version: 1.6696.0
+  OptionalDependencies: []
 Dodu_Skinmod:
   URL: https://gamebanana.com/mmdl/1802029
   MirrorName: '1802029'
@@ -47231,6 +47302,55 @@ FloatySpikes:
   - Name: SorbetHelper
     Version: 1.1.1
   OptionalDependencies: []
+Flock of the Flower:
+  URL: https://gamebanana.com/mmdl/1953849
+  MirrorName: '1953849'
+  Dependencies:
+  - Name: AdamsAddons
+    Version: 1.16.0
+  - Name: AltSidesHelper
+    Version: 1.7.1
+  - Name: BrokemiaHelper
+    Version: 1.8.5
+  - Name: ChroniaHelper
+    Version: 1.60.8
+  - Name: CrystallineHelper
+    Version: 1.17.3
+  - Name: EeveeHelper
+    Version: 1.12.6
+  - Name: Everest
+    Version: 1.6314.0
+  - Name: FemtoHelper
+    Version: 1.16.9
+  - Name: FlaglinesAndSuch
+    Version: 1.6.80
+  - Name: FrostHelper
+    Version: 1.81.2
+  - Name: HamburgerHelper
+    Version: 0.1.23
+  - Name: HonlyHelper
+    Version: 1.7.5
+  - Name: LuaCutscenes
+    Version: 0.2.13
+  - Name: LylyraHelper
+    Version: 1.3.34
+  - Name: MaxHelpingHand
+    Version: 1.40.12
+  - Name: SorbetHelper
+    Version: 1.9.2
+  - Name: VivHelper
+    Version: 1.14.10
+  - Name: WindHelper
+    Version: 1.5.3
+  - Name: XaphanHelper
+    Version: 1.0.82
+  - Name: audiohelper
+    Version: 0.7.0
+  - Name: auspicioushelper
+    Version: 0.4.9.4
+  - Name: bitsbolts
+    Version: 1.5.1
+  OptionalDependencies: []
 Flooded Caves:
   URL: https://gamebanana.com/mmdl/674664
   MirrorName: '674664'
@@ -51443,6 +51563,55 @@ GhostTemple:
   - Name: FemtoHelper
     Version: 1.3.0
   OptionalDependencies: []
+GiftInTheMachine:
+  URL: https://gamebanana.com/mmdl/1955817
+  MirrorName: '1955817'
+  Dependencies:
+  - Name: ChronoHelper
+    Version: 1.3.3
+  - Name: CommunalHelper
+    Version: 1.25.10
+  - Name: CrystallineHelper
+    Version: 1.17.3
+  - Name: DJMapHelper
+    Version: 1.13.4
+  - Name: Everest
+    Version: 1.5720.0
+  - Name: ExtendedVariantMode
+    Version: 0.51.0
+  - Name: FactoryHelper
+    Version: 1.4.1
+  - Name: FemtoHelper
+    Version: 1.16.2
+  - Name: FlaglinesAndSuch
+    Version: 1.6.80
+  - Name: FrostHelper
+    Version: 1.81.1
+  - Name: JungleHelper
+    Version: 1.4.11
+  - Name: LunaticHelper
+    Version: 1.1.1
+  - Name: LylyraHelper
+    Version: 1.3.34
+  - Name: MaxHelpingHand
+    Version: 1.40.11
+  - Name: NerdHelper
+    Version: 1.6.4
+  - Name: PandorasBox
+    Version: 1.0.49
+  - Name: SSMHelper
+    Version: 1.2.17
+  - Name: ShroomHelper
+    Version: 1.2.10
+  - Name: SorbetHelper
+    Version: 1.9.2
+  - Name: VortexHelper
+    Version: 1.2.19
+  - Name: XaphanHelper
+    Version: 1.0.82
+  - Name: bitsbolts
+    Version: 1.3.3
+  OptionalDependencies: []
 Giga's Belated Birthday:
   URL: https://gamebanana.com/mmdl/1735230
   MirrorName: '1735230'
@@ -52412,6 +52581,41 @@ GoldberriesStats:
   Dependencies:
   - Name: EverestCore
     Version: 1.5935.0
+  OptionalDependencies: []
+Golden Hour:
+  URL: https://gamebanana.com/mmdl/1951972
+  MirrorName: '1951972'
+  Dependencies:
+  - Name: CherryHelper
+    Version: 1.8.2
+  - Name: CommunalHelper
+    Version: 1.24.4
+  - Name: CrystallineHelper
+    Version: 1.17.1
+  - Name: Everest
+    Version: 1.5986.0
+  - Name: FlaglinesAndSuch
+    Version: 1.6.50
+  - Name: FrostHelper
+    Version: 1.74.1
+  - Name: GravityHelper
+    Version: 1.2.33
+  - Name: MaxHelpingHand
+    Version: 1.39.9
+  - Name: NerdHelper
+    Version: 1.6.4
+  - Name: ProgHelper
+    Version: 1.5.2
+  - Name: SorbetHelper
+    Version: 1.9.2
+  - Name: Spooooky's Asset Pack
+    Version: 1.0.10
+  - Name: StyleMaskHelper
+    Version: 1.5.1
+  - Name: VortexHelper
+    Version: 1.2.19
+  - Name: bitsbolts
+    Version: 1.5.1
   OptionalDependencies: []
 Golden QOL:
   URL: https://gamebanana.com/mmdl/999235
@@ -58133,8 +58337,8 @@ It's Wednesday Somewhere Else:
     Version: 1.3471.0
   OptionalDependencies: []
 ItFallsThroughCracks:
-  URL: https://gamebanana.com/mmdl/1704193
-  MirrorName: '1704193'
+  URL: https://gamebanana.com/mmdl/1954451
+  MirrorName: '1954451'
   Dependencies:
   - Name: BGswitch
     Version: 1.2.2
@@ -61660,8 +61864,8 @@ Lavender Love:
     Version: 1.4.6
   OptionalDependencies: []
 Lavender's Summit:
-  URL: https://gamebanana.com/mmdl/1937317
-  MirrorName: '1937317'
+  URL: https://gamebanana.com/mmdl/1953450
+  MirrorName: '1953450'
   Dependencies:
   - Name: Everest
     Version: 1.6771.0
@@ -63785,8 +63989,8 @@ LizardsLake:
     Version: 1.1.6
   OptionalDependencies: []
 LocalCoop:
-  URL: https://gamebanana.com/mmdl/1951213
-  MirrorName: '1951213'
+  URL: https://gamebanana.com/mmdl/1952267
+  MirrorName: '1952267'
   Dependencies:
   - Name: EverestCore
     Version: 1.6722.0
@@ -68873,11 +69077,11 @@ MaxBoiEvent3:
     Version: 1.5.4
   OptionalDependencies: []
 MaxHelpingHand:
-  URL: https://gamebanana.com/mmdl/1897055
-  MirrorName: '1897055'
+  URL: https://gamebanana.com/mmdl/1952461
+  MirrorName: '1952461'
   Dependencies:
   - Name: Everest
-    Version: 1.6696.0
+    Version: 1.6771.0
   OptionalDependencies:
   - Name: FlaglinesAndSuch
     Version: 1.6.8
@@ -70388,8 +70592,8 @@ MiniboxForMadeline:
   Dependencies: []
   OptionalDependencies: []
 MintChocolateHelper:
-  URL: https://gamebanana.com/mmdl/1827673
-  MirrorName: '1827673'
+  URL: https://gamebanana.com/mmdl/1952147
+  MirrorName: '1952147'
   Dependencies:
   - Name: EverestCore
     Version: 1.5935.0
@@ -72116,8 +72320,8 @@ MothCave:
     Version: 1.32.0
   OptionalDependencies: []
 Mothgirl-Ar_Skinmod_Fia:
-  URL: https://gamebanana.com/mmdl/1880860
-  MirrorName: '1880860'
+  URL: https://gamebanana.com/mmdl/1954395
+  MirrorName: '1954395'
   Dependencies:
   - Name: Everest
     Version: 1.4465.0
@@ -81355,6 +81559,15 @@ PersistenceHelper:
   - Name: Everest
     Version: 1.3164.0
   OptionalDependencies: []
+PetalFeatherBerries:
+  URL: https://gamebanana.com/mmdl/1953179
+  MirrorName: '1953179'
+  Dependencies:
+  - Name: Everest
+    Version: 1.6314.0
+  OptionalDependencies:
+  - Name: CollabUtils2
+    Version: 1.13.7
 Petals for the Departed:
   URL: https://gamebanana.com/mmdl/1727485
   MirrorName: '1727485'
@@ -88616,6 +88829,23 @@ RhiRandon't:
   - Name: bitsbolts
     Version: 1.5.1
   OptionalDependencies: []
+RhiWater:
+  URL: https://gamebanana.com/mmdl/1953501
+  MirrorName: '1953501'
+  Dependencies:
+  - Name: CollabUtils2
+    Version: 1.13.7
+  - Name: CommunalHelper
+    Version: 1.25.10
+  - Name: Everest
+    Version: 1.6776.0
+  - Name: GravityHelper
+    Version: 1.2.33
+  - Name: MaxHelpingHand
+    Version: 1.40.12
+  - Name: ScugHelper
+    Version: 2.53.4
+  OptionalDependencies: []
 RhythmUniverse:
   URL: https://gamebanana.com/mmdl/479650
   MirrorName: '479650'
@@ -93615,8 +93845,8 @@ Senseless100DreamDashes:
     Version: 1.14.10
   OptionalDependencies: []
 SenselessPoRoMoL+:
-  URL: https://gamebanana.com/mmdl/1935606
-  MirrorName: '1935606'
+  URL: https://gamebanana.com/mmdl/1952467
+  MirrorName: '1952467'
   Dependencies:
   - Name: Aqua
     Version: 1.2.2
@@ -93811,8 +94041,8 @@ SenselessSecretSanta:
     Version: 1.0.0
   OptionalDependencies: []
 SenselessSpiritJaunt:
-  URL: https://gamebanana.com/mmdl/1936573
-  MirrorName: '1936573'
+  URL: https://gamebanana.com/mmdl/1952951
+  MirrorName: '1952951'
   Dependencies:
   - Name: AdamsAddons
     Version: 1.15.01
@@ -94067,8 +94297,8 @@ SenselessVernalAutumnal:
     Version: 1.3.6
   OptionalDependencies: []
 SenselessZescent:
-  URL: https://gamebanana.com/mmdl/1940870
-  MirrorName: '1940870'
+  URL: https://gamebanana.com/mmdl/1953061
+  MirrorName: '1953061'
   Dependencies:
   - Name: AchievementHelper
     Version: 1.0.4
@@ -94177,7 +94407,7 @@ SenselessZescent:
   - Name: SafeRespawnCrumble
     Version: 1.2.0
   - Name: SenselessZescentAssets
-    Version: 3.0.0
+    Version: 3.0.6
   - Name: SenselessZescentAudioA
     Version: 1.9.0
   - Name: ShroomHelper
@@ -94214,8 +94444,8 @@ SenselessZescent:
     Version: 1.0.0
   OptionalDependencies: []
 SenselessZescentAncestor:
-  URL: https://gamebanana.com/mmdl/1935444
-  MirrorName: '1935444'
+  URL: https://gamebanana.com/mmdl/1952952
+  MirrorName: '1952952'
   Dependencies:
   - Name: AdamsAddons
     Version: 1.14.12
@@ -94317,8 +94547,8 @@ SenselessZescentAncestor:
     Version: 1.3.10
   OptionalDependencies: []
 SenselessZescentAssets:
-  URL: https://gamebanana.com/mmdl/1940936
-  MirrorName: '1940936'
+  URL: https://gamebanana.com/mmdl/1953063
+  MirrorName: '1953063'
   Dependencies:
   - Name: AchievementHelper
     Version: 1.0.5
@@ -94474,6 +94704,8 @@ SenselessZescentAssets:
     Version: 1.3.3
   - Name: memorialHelper
     Version: 1.0.4
+  - Name: AurorasAdditions
+    Version: 1.4.2
   OptionalDependencies: []
 SenselessZescentAudioA:
   URL: https://gamebanana.com/mmdl/1623726
@@ -94491,8 +94723,8 @@ SenselessZescentAudioC:
   Dependencies: []
   OptionalDependencies: []
 SenselessZescentPrelude01:
-  URL: https://gamebanana.com/mmdl/1951331
-  MirrorName: '1951331'
+  URL: https://gamebanana.com/mmdl/1952393
+  MirrorName: '1952393'
   Dependencies:
   - Name: AdamsAddons
     Version: 1.15.07
@@ -102461,8 +102693,8 @@ StrawberryJam2021Cured:
   - Name: CelesteTAS
     Version: 3.25.8
 StrawberryJamArchipelago:
-  URL: https://gamebanana.com/mmdl/1950915
-  MirrorName: '1950915'
+  URL: https://gamebanana.com/mmdl/1954927
+  MirrorName: '1954927'
   Dependencies:
   - Name: EverestCore
     Version: 1.5752.0
@@ -102478,6 +102710,8 @@ StrawberryJamArchipelago:
     Version: 1.14.1
   - Name: BrokemiaHelper
     Version: 1.8.5
+  - Name: CanyonHelper
+    Version: 1.1.6
   - Name: CavernHelper
     Version: 1.3.7
   - Name: CherryHelper
@@ -103106,6 +103340,27 @@ SubpixelJelly:
   Dependencies:
   - Name: Everest
     Version: 1.3164.0
+  OptionalDependencies: []
+Substructure:
+  URL: https://gamebanana.com/mmdl/1952810
+  MirrorName: '1952810'
+  Dependencies:
+  - Name: CherryHelper
+    Version: 1.8.2
+  - Name: CommunalHelper
+    Version: 1.25.10
+  - Name: Everest
+    Version: 1.6771.0
+  - Name: ExtendedVariantMode
+    Version: 0.51.3
+  - Name: FrostHelper
+    Version: 1.81.2
+  - Name: GravityHelper
+    Version: 1.2.33
+  - Name: MaxHelpingHand
+    Version: 1.40.12
+  - Name: SorbetHelper
+    Version: 1.9.2
   OptionalDependencies: []
 SuburbanNebula:
   URL: https://gamebanana.com/mmdl/873092
@@ -112059,6 +112314,29 @@ TheoModv2:
   - Name: Everest
     Version: NoVersion
   OptionalDependencies: []
+TheoMoon:
+  URL: https://gamebanana.com/mmdl/1955207
+  MirrorName: '1955207'
+  Dependencies:
+  - Name: BrokemiaHelper
+    Version: 1.8.5
+  - Name: ContortHelper
+    Version: 1.5.5
+  - Name: Everest
+    Version: 1.6722.0
+  - Name: FemtoHelper
+    Version: 1.16.7
+  - Name: FrostHelper
+    Version: 1.81.2
+  - Name: GravityHelper
+    Version: 1.2.33
+  - Name: LunaticHelper
+    Version: 1.1.1
+  - Name: MaxHelpingHand
+    Version: 1.40.12
+  - Name: VivHelper
+    Version: 1.14.10
+  OptionalDependencies: []
 TheoRoomsAdvanced:
   URL: https://gamebanana.com/mmdl/1687210
   MirrorName: '1687210'
@@ -114496,8 +114774,8 @@ Tricolor:
     Version: 1.0.76
   OptionalDependencies: []
 Trippin On Battery Acid:
-  URL: https://gamebanana.com/mmdl/1917879
-  MirrorName: '1917879'
+  URL: https://gamebanana.com/mmdl/1952978
+  MirrorName: '1952978'
   Dependencies:
   - Name: Batteries
     Version: 1.1.4
@@ -121294,6 +121572,39 @@ WinterWalk:
   - Name: JungleHelper
     Version: 1.1.3
   OptionalDependencies: []
+WintersWay:
+  URL: https://gamebanana.com/mmdl/1953263
+  MirrorName: '1953263'
+  Dependencies:
+  - Name: CanyonHelper
+    Version: 1.1.6
+  - Name: ChronoHelper
+    Version: 1.3.3
+  - Name: CommunalHelper
+    Version: 1.25.10
+  - Name: Everest
+    Version: 1.6771.0
+  - Name: FemtoHelper
+    Version: 1.16.9
+  - Name: FrostHelper
+    Version: 1.81.2
+  - Name: HonlyHelper
+    Version: 1.7.5
+  - Name: LollydesSjStuffs
+    Version: 1.1.3
+  - Name: MaxHelpingHand
+    Version: 1.40.12
+  - Name: PrismaticHelper
+    Version: 1.12.0
+  - Name: ScugHelper
+    Version: 2.53.4
+  - Name: ShroomHelper
+    Version: 1.2.10
+  - Name: SorbetHelper
+    Version: 1.9.2
+  - Name: VortexHelper
+    Version: 1.2.19
+  OptionalDependencies: []
 Wintry Cliffs:
   URL: https://gamebanana.com/mmdl/783310
   MirrorName: '783310'
@@ -122369,6 +122680,13 @@ YearOfTheRabbit:
     Version: 1.14.3
   - Name: Everest
     Version: 1.3650.0
+  OptionalDependencies: []
+Yearning:
+  URL: https://gamebanana.com/mmdl/1953828
+  MirrorName: '1953828'
+  Dependencies:
+  - Name: Everest
+    Version: 1.6771.0
   OptionalDependencies: []
 YearofPlix:
   URL: https://gamebanana.com/mmdl/919852
@@ -124268,6 +124586,25 @@ aWake:
   - Name: VortexHelper
     Version: 1.2.11
   OptionalDependencies: []
+aaJimmy Christmas Special:
+  URL: https://gamebanana.com/mmdl/1954533
+  MirrorName: '1954533'
+  Dependencies:
+  - Name: CommunalHelper
+    Version: 1.26.0
+  - Name: Everest
+    Version: 1.6771.0
+  - Name: FemtoHelper
+    Version: 1.16.12
+  - Name: FrostHelper
+    Version: 1.81.2
+  - Name: MaxHelpingHand
+    Version: 1.40.12
+  - Name: ScugHelper
+    Version: 2.53.4
+  - Name: VivHelper
+    Version: 1.14.10
+  OptionalDependencies: []
 aaaaa:
   URL: https://gamebanana.com/mmdl/1363328
   MirrorName: '1363328'
@@ -125374,8 +125711,8 @@ anybody can find love (except you_):
     Version: 1.1.9
   OptionalDependencies: []
 aonHelper:
-  URL: https://gamebanana.com/mmdl/1937120
-  MirrorName: '1937120'
+  URL: https://gamebanana.com/mmdl/1954684
+  MirrorName: '1954684'
   Dependencies:
   - Name: EverestCore
     Version: 1.6771.0
@@ -130154,8 +130491,8 @@ darkmoonruins:
     Version: 1.2.4
   OptionalDependencies: []
 darktheme:
-  URL: https://gamebanana.com/mmdl/1894988
-  MirrorName: '1894988'
+  URL: https://gamebanana.com/mmdl/1953693
+  MirrorName: '1953693'
   Dependencies:
   - Name: EverestCore
     Version: 1.5935.0
@@ -132901,6 +133238,129 @@ foxmod dlc:
     Version: 1.3070.0
   - Name: wolfy's weird fox thing
     Version: 1.0.3
+  OptionalDependencies: []
+fragmentsofhermind:
+  URL: https://gamebanana.com/mmdl/1954258
+  MirrorName: '1954258'
+  Dependencies:
+  - Name: AdamsAddons
+    Version: 1.14.8
+  - Name: AdventureHelper
+    Version: 1.6.0
+  - Name: Anonhelper
+    Version: 1.1.1
+  - Name: ArphimigonsToyBox
+    Version: 1.4.1
+  - Name: AurorasHelper
+    Version: 0.12.5
+  - Name: Batteries
+    Version: 1.1.4
+  - Name: BrokemiaHelper
+    Version: 1.8.3
+  - Name: CavernHelper
+    Version: 1.3.7
+  - Name: CherryHelper
+    Version: 1.8.2
+  - Name: ChroniaHelper
+    Version: 1.32.5
+  - Name: CollabUtils2
+    Version: 1.10.14
+  - Name: CommunalHelper
+    Version: 1.23.0
+  - Name: ContortHelper
+    Version: 1.5.5
+  - Name: CpopHelper
+    Version: 1.3.0
+  - Name: CrystallineHelper
+    Version: 1.16.6
+  - Name: DJMapHelper
+    Version: 1.13.4
+  - Name: DoonvHelper
+    Version: 1.0.3
+  - Name: DzhakeHelper
+    Version: 1.4.19
+  - Name: Everest
+    Version: 1.6397.0
+  - Name: Everest
+    Version: 1.6485.0
+  - Name: Everest
+    Version: 1.6623.0
+  - Name: Everest
+    Version: 1.5562.0
+  - Name: ExtendedVariantMode
+    Version: 0.41.1
+  - Name: FemtoHelper
+    Version: 1.13.10
+  - Name: FlaglinesAndSuch
+    Version: 1.6.41
+  - Name: FrostHelper
+    Version: 1.69.1
+  - Name: GlassHelper
+    Version: 1.0.2
+  - Name: GravityHelper
+    Version: 1.2.23
+  - Name: GrayscaleStylegrounds
+    Version: 1.1.0
+  - Name: IsaGrabBag
+    Version: 1.7.3
+  - Name: JackalHelper
+    Version: 1.7.5
+  - Name: JungleHelper
+    Version: 1.3.6
+  - Name: KoseiHelper
+    Version: 1.20.3.0
+  - Name: LuaCutscenes
+    Version: 0.2.13
+  - Name: LylyraHelper
+    Version: 1.3.17
+  - Name: MaxHelpingHand
+    Version: 1.36.2
+  - Name: Maya's Helper
+    Version: 1.1.3
+  - Name: Microlith57MiscellaneousMechanics
+    Version: 1.2.2
+  - Name: MoreDasheline
+    Version: 1.7.1
+  - Name: NerdHelper
+    Version: 1.6.3
+  - Name: OutbackHelper
+    Version: 1.7.3
+  - Name: PandorasBox
+    Version: 1.0.49
+  - Name: PlatinumStrawberry
+    Version: 1.1.1.0
+  - Name: PrismaticHelper
+    Version: 1.12.0
+  - Name: ProgHelper
+    Version: 1.5.1
+  - Name: ScugHelper
+    Version: 2.44.0
+  - Name: ShroomHelper
+    Version: 1.2.10
+  - Name: SorbetHelper
+    Version: 1.7.7
+  - Name: Spooooky's Asset Pack
+    Version: 1.0.9
+  - Name: StyleMaskHelper
+    Version: 1.4.0
+  - Name: VivHelper
+    Version: 1.14.10
+  - Name: VortexHelper
+    Version: 1.2.19
+  - Name: XaphanHelper
+    Version: 1.0.76
+  - Name: YetAnotherHelper
+    Version: 1.2.5
+  - Name: ZoomOutHelperPrototype
+    Version: 0.2.0
+  - Name: audiohelper
+    Version: 0.2.0
+  - Name: auspicioushelper
+    Version: 0.3.11
+  - Name: bitsbolts
+    Version: 1.4.4
+  - Name: memorialHelper
+    Version: 1.0.4
   OptionalDependencies: []
 frame perfect downdash super:
   URL: https://gamebanana.com/mmdl/1747675

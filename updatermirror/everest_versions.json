@@ -1,5 +1,20 @@
 [
   {
+    "date": "2026-12-24T19:22:15.943949Z",
+    "olympusBuildFileSize": 73474491,
+    "mainFileSize": 71949604,
+    "mainDownload": "https://dev.azure.com/EverestAPI/Everest/_apis/build/builds/6119/artifacts?artifactName=main&api-version=5.0&%24format=zip",
+    "author": "SilverDorian46",
+    "commit": "3284d66b0a02dc4f0d5625e7da7721e9daaf5e28",
+    "description": "Custom Scenery Tiles",
+    "branch": "dev",
+    "version": 6819,
+    "isNative": true,
+    "olympusMetaDownload": "https://dev.azure.com/EverestAPI/Everest/_apis/build/builds/6119/artifacts?artifactName=olympus-meta&api-version=5.0&%24format=zip",
+    "olympusMetaFileSize": 269,
+    "olympusBuildDownload": "https://dev.azure.com/EverestAPI/Everest/_apis/build/builds/6119/artifacts?artifactName=olympus-build&api-version=5.0&%24format=zip"
+  },
+  {
     "date": "2026-12-21T22:52:27.9394852Z",
     "olympusBuildFileSize": 73473995,
     "mainFileSize": 71949175,
