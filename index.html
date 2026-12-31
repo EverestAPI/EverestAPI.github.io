@@ -49,36 +49,35 @@
                     <li><a id="toplink-wiki" class="button" href="https://github.com/EverestAPI/Resources/wiki"><div class="toplink-icon"></div><div class="toplink-text">Check the Wiki</div></a></li>
                 </ul>
 
-                <p>Everest is an <a href="https://github.com/EverestAPI">open-source</a> mod loader and modding API for <a href="http://www.celestegame.com/">Celeste</a>, allowing you to create custom map packs, texture replacements and code mods to your heart's content.</p>
+                <p><strong>Everest</strong> is an <a href="https://github.com/EverestAPI" target="_blank">open-source</a> mod loader and modding API for <a href="http://www.celestegame.com/" target="_blank">Celeste</a>, allowing you to create custom map packs, texture replacements and code mods to your heart's content.</p>
 
                 <h2 id="features">Features</h2>
-                <p class="note">
-                    <img class="haha" src="/main/haha.png" alt="granny laughing">
-                    We're too busy and don't have time to update this list.<br>
-                    It would also be longer if that Berry guy would've ignored us!
-                </p>
                 <ul>
-                    <li>In-game updater and dependency downloader</li>
-                    <li>Cross-platform: Windows, macOS, Linux
-                        <ul>
-                            <li>Works with itch.io, Steam and Epic Games.</li>
-                            <li>Doesn't (and probably won't ever) work with the Windows Store.</li>
-                        </ul>
-                    </li>
-                    <li>TASBot-verified</li>
-                    <li><strong>Easily switch between Everest and vanilla Celeste from the title screen or Olympus</strong></li>
                     <li>Load mod files without messing with your original files:
                         <ul>
-                            <li>Custom sound effects</li>
-                            <li>New decals, tilesets, sprites and other graphics</li>
-                            <li>Custom character dialogues</li>
-                            <li>Completely new maps and campaigns</li>
+                            <li><a href="https://gamebanana.com/mods/cats/6800" target="_blank">Completely new maps and campaigns</a></li>
+                            <li><a href="https://gamebanana.com/mods/cats/4633" target="_blank">Custom character dialogues</a></li>
+                            <li>New
+                                <a href="https://gamebanana.com/mods/cats/11181" target="_blank">skins</a>,
+                                <a href="https://gamebanana.com/mods/cats/15656" target="_blank">audio</a> and
+                                <a href="https://gamebanana.com/mods/cats/15657" target="_blank">graphics</a>
+                            </li>
+                            <li>New gameplay mechanics with <a href="https://gamebanana.com/mods/cats/5081" target="_blank">helpers</a></li>
                             <li>And anything else thanks to code mods</li>
                         </ul>
                     </li>
-                    <li>Sound test - <strong>including easter eggs hidden in Celeste by the legendary Kevin Regamey</strong></li>
+                    <li>In-game updater and dependency downloader</li>
+                    <li>Cross-platform: Windows, macOS, Linux
+                        <ul>
+                            <li>Works with itch.io, Steam and Epic Games</li>
+                            <li>Doesn't (and probably won't ever) work with the Microsoft Store</li>
+                        </ul>
+                    </li>
+                    <li>Preserves vanilla behavior for speedrun practice and <abbr title="Tool-Assisted Speedrunning">TASing</abbr></li>
+                    <li><strong>Easily switch between Everest and vanilla Celeste from the title screen or Olympus</strong></li>
                     <li>Quality of life improvements:
                         <ul>
+                            <li>Infinite save files</li>
                             <li>Gets you out of most softlocks (disabled for vanilla maps)</li>
                             <li>Discord Rich Presence - share your stats live</li>
                             <li>Use your keyboard to rename save files</li>
@@ -94,7 +93,7 @@
                             <li>Speaking of console: Live log output using the <code>--console</code> launch flag</li>
                         </ul>
                     </li>
-                    <li><strong>A lot</strong> of unhardcoded and customizable entities for your custom maps</li>
+                    <li><strong>Many</strong> game tweaks to make the game easier to mod</li>
                     <li>And much more that did not fit into this list. Whew!</li>
                 </ul>
 
@@ -106,6 +105,13 @@
                     YOLO! This fancy tech is actively worked on, so don't be surprised if it blows up in your face.<br>
                     Please report all bugs to the Everest Team in #modding_help on the Celeste Discord server!<br>
                     Feel free to scroll down to the manual installation instructions if this doesn't work.
+                </p>
+                <p>
+                    <strong>Olympus</strong> is a separate program that allows you to install Everest, download new mods,
+                    manage and update the ones you already have, and install a map editor to start creating your own maps.
+                </p>
+                <p class="note">
+                    <strong>&#x26A0;&#xFE0F;&nbsp;&nbsp;Everest doesn't work with the Celeste 1.5.0.0 beta yet.</strong> Downgrade before you try to install Everest.
                 </p>
                 <ul>
                     <li>
@@ -166,7 +172,7 @@
                                 If it doesn't, here are some things to check:
                                 <ul>
                                     <li>You might need to install FUSE 2 for the bundled love2d to work. Check <a href="https://github.com/AppImage/AppImageKit/wiki/FUSE" target="_blank">this page</a> for instructions. Do <b>not</b> run <code>apt install fuse</code>!</li>
-                                    <li>If the bundled love2d doesn't work and your distro provides it via the package manager, try that.</li>
+                                    <li>If you have <code>love2d</code> installed via your package manager, try uninstalling it.</li>
                                     <li>If you are on Arch Linux, you can give <a href="https://aur.archlinux.org/packages/olympus" target="_blank">the unofficial AUR package</a> a try.</li>
                                     <li>Alternatively, you could also try out <a href='https://flathub.org/apps/io.github.everestapi.Olympus' target='_blank'>the Flathub package</a>.</li>
                                 </ul>
@@ -189,9 +195,14 @@
                 <img class="screenshot" src="/main/olympus.png" alt="a screenshot of the olympus installer">
 
                 <h3 id="windows-auto-installer">Everest.Installer for Windows (old)</h3>
+                <p>
+                    This installer is not maintained anymore and only allows you to install and uninstall Everest.
+                    It is recommended to use <a href="#olympus">Olympus</a> instead.
+                </p>
                 <ul>
                     <li><a href="https://gamebanana.com/tools/download/6449">Download <strong><code>everestinstaller.exe</code></strong> and run it.</a></li>
                     <li>If Windows SmartScreen blocks it, tell it to run anyway.</li>
+                    <li>If you see 2 Everest stable versions in a row and the first one won't install, try the second one.</li>
                 </ul>
 
                 <h3 id="cross-platform-manual-installation">Cross-platform manual installation</h3>
