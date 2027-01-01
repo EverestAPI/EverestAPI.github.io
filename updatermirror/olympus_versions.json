@@ -1,5 +1,23 @@
 [
   {
+    "date": "2027-01-01T11:07:31.9898256Z",
+    "changelog": "∙ Properly detect the Celeste 1.5.0.0 beta version",
+    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6157/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
+    "branch": "main",
+    "version": "27.01.01.02",
+    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6157/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
+    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6157/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
+  },
+  {
+    "date": "2027-01-01T10:35:36.9182876Z",
+    "changelog": "∙ Updated the OlympUI library",
+    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6156/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
+    "branch": "main",
+    "version": "27.01.01.01",
+    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6156/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
+    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6156/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
+  },
+  {
     "date": "2026-12-31T09:31:46.5932555Z",
     "changelog": "∙ Updated the OlympUI library",
     "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/6150/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
@@ -187,14 +205,5 @@
     "version": "26.11.11.02",
     "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5990/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
     "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5990/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
-  },
-  {
-    "date": "2026-11-01T19:54:29.6359843Z",
-    "changelog": "∙ Chinese translation update",
-    "windowsDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5973/artifacts?artifactName=windows.main&api-version=5.0&%24format=zip",
-    "branch": "main",
-    "version": "26.11.01.02",
-    "macosDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5973/artifacts?artifactName=macos.main&api-version=5.0&%24format=zip",
-    "linuxDownload": "https://dev.azure.com/EverestAPI/Olympus/_apis/build/builds/5973/artifacts?artifactName=linux.main&api-version=5.0&%24format=zip"
   }
 ]
