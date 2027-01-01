@@ -33097,8 +33097,8 @@ CrumbledRuins:
     Version: 1.13.2
   OptionalDependencies: []
 Crumbling:
-  URL: https://gamebanana.com/mmdl/1946319
-  MirrorName: '1946319'
+  URL: https://gamebanana.com/mmdl/1967980
+  MirrorName: '1967980'
   Dependencies:
   - Name: AdamsAddons
     Version: 1.15.05
@@ -37431,8 +37431,8 @@ DesertZipMover:
     Version: 1.29.5
   OptionalDependencies: []
 Desires of the Fallen:
-  URL: https://gamebanana.com/mmdl/1922109
-  MirrorName: '1922109'
+  URL: https://gamebanana.com/mmdl/1968174
+  MirrorName: '1968174'
   Dependencies:
   - Name: ChroniaHelper
     Version: 1.59.0
@@ -46381,8 +46381,8 @@ FemboyIndustriesBuildswaps:
     Version: 1.0.4
   OptionalDependencies: []
 FemtoHelper:
-  URL: https://gamebanana.com/mmdl/1956139
-  MirrorName: '1956139'
+  URL: https://gamebanana.com/mmdl/1967983
+  MirrorName: '1967983'
   Dependencies:
   - Name: Everest
     Version: 1.6823.0
@@ -114740,6 +114740,158 @@ Tower of the 28th Sun:
     Version: 1.33.7
   - Name: VortexHelper
     Version: 1.2.19
+  OptionalDependencies: []
+TowerCollab:
+  URL: https://gamebanana.com/mmdl/1967792
+  MirrorName: '1967792'
+  Dependencies:
+  - Name: AdamsAddons
+    Version: 1.12.10
+  - Name: AdventureHelper
+    Version: 1.6.0
+  - Name: ArphimigonsToyBox
+    Version: 1.4.0
+  - Name: AurorasHelper
+    Version: 0.12.2
+  - Name: Batteries
+    Version: 1.1.4
+  - Name: BounceHelper
+    Version: 1.13.0
+  - Name: BrassHelper
+    Version: 0.2.0
+  - Name: BrokemiaHelper
+    Version: 1.8.2
+  - Name: CanyonHelper
+    Version: 1.1.4
+  - Name: CavernHelper
+    Version: 1.3.7
+  - Name: CherryHelper
+    Version: 1.8.1
+  - Name: ChroniaHelper
+    Version: 1.31.2
+  - Name: CollabUtils2
+    Version: 1.10.14
+  - Name: CommunalHelper
+    Version: 1.21.1
+  - Name: ContortHelper
+    Version: 1.5.5
+  - Name: CpopHelper
+    Version: 1.3.0
+  - Name: CrystallineHelper
+    Version: 1.16.5
+  - Name: DJMapHelper
+    Version: 1.13.4
+  - Name: DzhakeHelper
+    Version: 1.4.9
+  - Name: EeveeHelper
+    Version: 1.12.2
+  - Name: Everest
+    Version: 1.6249.0
+  - Name: EverestCore
+    Version: 1.4673.0
+  - Name: ExtendedVariantMode
+    Version: 0.40.1
+  - Name: FancyTileEntities
+    Version: 1.6.2
+  - Name: FemtoHelper
+    Version: 1.12.26
+  - Name: FlaglinesAndSuch
+    Version: 1.6.30
+  - Name: FrostHelper
+    Version: 1.67.4
+  - Name: GameHelper
+    Version: 1.7.0.0
+  - Name: GravityHelper
+    Version: 1.2.23
+  - Name: HonlyHelper
+    Version: 1.7.5
+  - Name: IsaGrabBag
+    Version: 1.7.1
+  - Name: JackalHelper
+    Version: 1.7.3
+  - Name: JungleHelper
+    Version: 1.3.3
+  - Name: Kelper
+    Version: 0.5.3
+  - Name: KoseiHelper
+    Version: 1.10.2.1
+  - Name: KyfexHelper
+    Version: 0.14.0
+  - Name: LuaCutscenes
+    Version: 0.2.13
+  - Name: LunaticHelper
+    Version: 1.1.1
+  - Name: MaxAlHelper
+    Version: 0.3.1
+  - Name: MaxHelpingHand
+    Version: 1.33.7
+  - Name: MultiheartHelper
+    Version: 0.1.0
+  - Name: NerdHelper
+    Version: 1.6.2
+  - Name: OutbackHelper
+    Version: 1.7.3
+  - Name: OzmasOddities
+    Version: 0.6.5
+  - Name: PandorasBox
+    Version: 1.0.49
+  - Name: PlatinumStrawberry
+    Version: 1.0.2.0
+  - Name: PrismaticHelper
+    Version: 1.12.0
+  - Name: ProgHelper
+    Version: 1.3.6
+  - Name: QuantumMechanics
+    Version: 1.3.0
+  - Name: ReallyBigHelper
+    Version: 1.1.3
+  - Name: ReverseHelper
+    Version: 1.15.11
+  - Name: SaladimHelper
+    Version: 0.3.4
+  - Name: ShroomHelper
+    Version: 1.2.9
+  - Name: SorbetHelper
+    Version: 1.7.2
+  - Name: Spekio's Toolbox
+    Version: 1.4.0
+  - Name: Spooooky's Asset Pack
+    Version: 1.0.9
+  - Name: StyleMaskHelper
+    Version: 1.3.3
+  - Name: TowerCollabAudio (A)
+    Version: 1.1.0
+  - Name: TowerCollabAudio (B)
+    Version: 1.1.0
+  - Name: UnderDragon's Decals Subsitory
+    Version: 1.0.0
+  - Name: UnderDragon's Greyscale Decals Subsitory
+    Version: 1.0.0
+  - Name: VivHelper
+    Version: 1.14.10
+  - Name: VortexHelper
+    Version: 1.2.18
+  - Name: XaphanHelper
+    Version: 1.0.63
+  - Name: auspicioushelper
+    Version: 0.1.10
+  - Name: bitsbolts
+    Version: 1.3.6
+  - Name: memorialHelper
+    Version: 1.0.4
+  - Name: minecirehelper
+    Version: 1.0.0
+  - Name: audiohelper
+    Version: 0.2.0
+  - Name: WymikiAssetPack
+    Version: 1.0.1.1
+  OptionalDependencies: []
+TowerCollabAudio (A):
+  URL: https://gamebanana.com/mmdl/1965694
+  MirrorName: '1965694'
+  Dependencies:
+  - Name: Everest
+    Version: 1.5266.0
   OptionalDependencies: []
 TowerMap:
   URL: https://gamebanana.com/mmdl/1250085
