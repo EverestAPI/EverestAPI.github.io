@@ -1,20 +1,5 @@
 [
   {
-    "date": "2027-01-01T16:46:29.0395757Z",
-    "olympusBuildFileSize": 73241862,
-    "mainFileSize": 71712485,
-    "mainDownload": "https://dev.azure.com/EverestAPI/Everest/_apis/build/builds/6158/artifacts?artifactName=main&api-version=5.0&%24format=zip",
-    "author": "maddie480",
-    "commit": "227b4895334f44b5f3dbc5b4725361a6467d96aa",
-    "description": "Fix CI (stolen from #1220)",
-    "branch": "dev-1.5",
-    "version": 6858,
-    "isNative": true,
-    "olympusMetaDownload": "https://dev.azure.com/EverestAPI/Everest/_apis/build/builds/6158/artifacts?artifactName=olympus-meta&api-version=5.0&%24format=zip",
-    "olympusMetaFileSize": 269,
-    "olympusBuildDownload": "https://dev.azure.com/EverestAPI/Everest/_apis/build/builds/6158/artifacts?artifactName=olympus-build&api-version=5.0&%24format=zip"
-  },
-  {
     "date": "2026-12-31T17:14:12.0916213Z",
     "olympusBuildFileSize": 73241672,
     "mainFileSize": 71712462,

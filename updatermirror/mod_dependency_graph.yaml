@@ -14444,18 +14444,18 @@ Blindsided:
     Version: 1.1809.0
   OptionalDependencies: []
 BlinkHelper:
-  URL: https://gamebanana.com/mmdl/1957235
-  MirrorName: '1957235'
+  URL: https://gamebanana.com/mmdl/1969686
+  MirrorName: '1969686'
   Dependencies:
   - Name: EverestCore
     Version: 1.5577.0
   OptionalDependencies: []
 BlinkHelperExampleMaps:
-  URL: https://gamebanana.com/mmdl/1494046
-  MirrorName: '1494046'
+  URL: https://gamebanana.com/mmdl/1969695
+  MirrorName: '1969695'
   Dependencies:
   - Name: BlinkHelper
-    Version: 0.1.1
+    Version: 0.1.4
   OptionalDependencies: []
 BlissFreezer:
   URL: https://gamebanana.com/mmdl/1747824
@@ -14553,6 +14553,21 @@ BlockmathQSides:
     Version: 1.1.1
   - Name: VortexHelper
     Version: 1.2.14
+  OptionalDependencies: []
+Blocks & Refills:
+  URL: https://gamebanana.com/mmdl/1969781
+  MirrorName: '1969781'
+  Dependencies:
+  - Name: ChroniaHelper
+    Version: 1.57.2
+  - Name: CommunalHelper
+    Version: 1.25.10
+  - Name: DBBHelper
+    Version: 1.1.3
+  - Name: Everest
+    Version: 1.5577.0
+  - Name: GravityHelper
+    Version: 1.2.28
   OptionalDependencies: []
 BloomCommand:
   URL: https://gamebanana.com/mmdl/483279
@@ -31363,8 +31378,8 @@ Corps:
     Version: 1.2.14
   OptionalDependencies: []
 CorreWithCare:
-  URL: https://gamebanana.com/mmdl/1965295
-  MirrorName: '1965295'
+  URL: https://gamebanana.com/mmdl/1968862
+  MirrorName: '1968862'
   Dependencies:
   - Name: Everest
     Version: 1.6722.0
@@ -37114,8 +37129,8 @@ Demo Metropolis:
     Version: 1.2.2
   OptionalDependencies: []
 DemoCaverns:
-  URL: https://gamebanana.com/mmdl/1767279
-  MirrorName: '1767279'
+  URL: https://gamebanana.com/mmdl/1968516
+  MirrorName: '1968516'
   Dependencies:
   - Name: ArphimigonsToyBox
     Version: 1.4.1
@@ -40598,6 +40613,13 @@ DrivingUnderGrinfluence:
     Version: 1.37.0
   - Name: PandorasBox
     Version: 1.0.49
+  OptionalDependencies: []
+Dropper:
+  URL: https://gamebanana.com/mmdl/1969754
+  MirrorName: '1969754'
+  Dependencies:
+  - Name: Everest
+    Version: '1.6842'
   OptionalDependencies: []
 Dry Grove:
   URL: https://gamebanana.com/mmdl/1330775
@@ -59382,8 +59404,8 @@ JellyOfMyTreehouse:
     Version: 1.0.30
   OptionalDependencies: []
 JellyParadise:
-  URL: https://gamebanana.com/mmdl/1781634
-  MirrorName: '1781634'
+  URL: https://gamebanana.com/mmdl/1969871
+  MirrorName: '1969871'
   Dependencies:
   - Name: AdamsAddons
     Version: 1.15.06
@@ -59407,20 +59429,28 @@ JellyParadise:
     Version: 1.6397.0
   - Name: ExtendedVariantMode
     Version: 0.50.3
+  - Name: FemtoHelper
+    Version: 1.16.2
   - Name: FlaglinesAndSuch
     Version: 1.6.71
   - Name: FlamecrafterAssetPack
     Version: 1.4.0
   - Name: FrostHelper
     Version: 1.79.0
+  - Name: GravityHelper
+    Version: 1.2.30
   - Name: JungleHelper
     Version: 1.4.10
   - Name: MaxHelpingHand
     Version: 1.40.7
   - Name: OutbackHelper
     Version: 1.7.3
+  - Name: ProgHelper
+    Version: 1.5.8
   - Name: SorbetHelper
     Version: 1.9.2
+  - Name: VanderWind
+    Version: 1.0.0
   - Name: VivHelper
     Version: 1.14.10
   - Name: VortexHelper
@@ -59429,6 +59459,8 @@ JellyParadise:
     Version: 1.0.79
   - Name: YetAnotherHelper
     Version: 1.2.5
+  - Name: auspicioushelper
+    Version: 0.4.9.4
   OptionalDependencies: []
 JellySmuggleMapOrSomeShitIdk:
   URL: https://gamebanana.com/mmdl/1912443
@@ -70906,8 +70938,8 @@ MiniboxForMadeline:
   Dependencies: []
   OptionalDependencies: []
 MintChocolateHelper:
-  URL: https://gamebanana.com/mmdl/1966050
-  MirrorName: '1966050'
+  URL: https://gamebanana.com/mmdl/1969239
+  MirrorName: '1969239'
   Dependencies:
   - Name: EverestCore
     Version: 1.5935.0
@@ -73617,8 +73649,8 @@ MulCaves:
     Version: 1.0.4
   OptionalDependencies: []
 MultiheartHelper:
-  URL: https://gamebanana.com/mmdl/1967559
-  MirrorName: '1967559'
+  URL: https://gamebanana.com/mmdl/1968699
+  MirrorName: '1968699'
   Dependencies:
   - Name: Everest
     Version: NoVersion
@@ -79098,6 +79130,15 @@ OqularHelper:
     Version: 1.6418.0
   - Name: EverestCore
     Version: 1.5935.0
+  OptionalDependencies: []
+Orange_The_Flower:
+  URL: https://gamebanana.com/mmdl/1968825
+  MirrorName: '1968825'
+  Dependencies:
+  - Name: Everest
+    Version: 1.5720.0
+  - Name: SkinModHelperPlus
+    Version: 0.16.5
   OptionalDependencies: []
 Orchid-Mod:
   URL: https://gamebanana.com/mmdl/893650
@@ -88782,6 +88823,13 @@ RetentionGym:
   - Name: memorialHelper
     Version: 1.0.4
   OptionalDependencies: []
+RetentionTemple:
+  URL: https://gamebanana.com/mmdl/1968404
+  MirrorName: '1968404'
+  Dependencies:
+  - Name: Everest
+    Version: 1.3761.0
+  OptionalDependencies: []
 Retro Ruins:
   URL: https://gamebanana.com/mmdl/803516
   MirrorName: '803516'
@@ -90982,8 +91030,8 @@ SFFC26Audio:
     Version: 1.6286.0
   OptionalDependencies: []
 SFFCM27:
-  URL: https://gamebanana.com/mmdl/1967416
-  MirrorName: '1967416'
+  URL: https://gamebanana.com/mmdl/1969626
+  MirrorName: '1969626'
   Dependencies:
   - Name: AdamsAddons
     Version: 1.15.8
@@ -104235,6 +104283,13 @@ SummitCAltSide:
   - Name: VivHelper
     Version: 1.14.2
   OptionalDependencies: []
+SummitDarkFountain:
+  URL: https://gamebanana.com/mmdl/1969681
+  MirrorName: '1969681'
+  Dependencies:
+  - Name: Everest
+    Version: 1.6771.0
+  OptionalDependencies: []
 SummitDashless:
   URL: https://gamebanana.com/mmdl/1813480
   MirrorName: '1813480'
@@ -114893,6 +114948,13 @@ TowerCollabAudio (A):
   - Name: Everest
     Version: 1.5266.0
   OptionalDependencies: []
+TowerCollabAudio (B):
+  URL: https://gamebanana.com/mmdl/1965702
+  MirrorName: '1965702'
+  Dependencies:
+  - Name: Everest
+    Version: 1.5266.0
+  OptionalDependencies: []
 TowerMap:
   URL: https://gamebanana.com/mmdl/1250085
   MirrorName: '1250085'
@@ -118482,6 +118544,13 @@ ValleyK:
     Version: 1.6.67
   - Name: MaxHelpingHand
     Version: 1.40.4
+  OptionalDependencies: []
+Van_puz:
+  URL: https://gamebanana.com/mmdl/1969812
+  MirrorName: '1969812'
+  Dependencies:
+  - Name: Everest
+    Version: 1.6662.0
   OptionalDependencies: []
 Vanilla Core:
   URL: https://gamebanana.com/mmdl/1254330
@@ -123680,8 +123749,8 @@ YouSpinMe:
     Version: 1.2.3
   OptionalDependencies: []
 Youner_PickingUpTheTrail:
-  URL: https://gamebanana.com/mmdl/1951645
-  MirrorName: '1951645'
+  URL: https://gamebanana.com/mmdl/1968600
+  MirrorName: '1968600'
   Dependencies:
   - Name: Anonhelper
     Version: 1.1.1
@@ -126638,11 +126707,11 @@ arSEnic:
     Version: 0.4.1
   OptionalDependencies: []
 arbitraryshape:
-  URL: https://gamebanana.com/mmdl/1689196
-  MirrorName: '1689196'
+  URL: https://gamebanana.com/mmdl/1969966
+  MirrorName: '1969966'
   Dependencies:
   - Name: ChroniaHelper
-    Version: 1.44.7
+    Version: 1.32.20
   - Name: Everest
     Version: 1.4818.0
   - Name: FrostHelper
@@ -134023,8 +134092,8 @@ foxmod dlc:
     Version: 1.0.3
   OptionalDependencies: []
 fragmentsofhermind:
-  URL: https://gamebanana.com/mmdl/1967458
-  MirrorName: '1967458'
+  URL: https://gamebanana.com/mmdl/1969699
+  MirrorName: '1969699'
   Dependencies:
   - Name: AdamsAddons
     Version: 1.14.8

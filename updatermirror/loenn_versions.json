@@ -20,21 +20,21 @@
     "node_id": "MDQ6VXNlcjQxMzUwNjQ=",
     "organizations_url": "https://api.github.com/users/Vexatos/orgs"
   },
-  "tag_name": "v1.0.13",
-  "created_at": "2026-11-05T16:44:51Z",
-  "body": "- Added Transition intro type\r\n- Added custom room colour to room attributes\r\n- Added room-wide fill mode to bucket tool\r\n- Added command line options to load only specific mods or no mods on launch\r\n- Changed strawberry pips display to a line to show their animation order\r\n- Styleground window is now completely empty in a map without stylegrounds until a styleground is added\r\n- Fixed Alt Music Trigger track selector showing unusable options\r\n- Fixed text on styleground dropdown in styleground window\r\n- Fixed dropdowns closing when using the scrollbar\r\n- Fixed crash when using custom language\r\n- Fixed oddities when placing entities with nodes\r\n- Fixed issue when saving over a vanilla map\r\n\r\n\r\nFor developers:\r\n\r\n- Added `nodeInitialCount` to entity and trigger plugins to determine the initial number of nodes on placement",
-  "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/437693051",
-  "assets_url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/437693051/assets",
+  "tag_name": "v1.0.14",
+  "created_at": "2027-01-02T13:27:33Z",
+  "body": "- Added X Only and Y Only attributes to Camera Offset Trigger\r\n- Added Only X attribute to Binoculars\r\n- Various improvements to dropdowns\r\n- Various improvements to memory usage\r\n- Fixed property windows being too wide\r\n- Fixed crash when using rectangle tool out of room bounds\r\n- Fixed crash when trying to draw an object from a broken plugin\r\n- Fixed broken selections after resizing rooms\r\n- Fixed crash when using Lönn with a drawing tablet\r\n- Fixed F5 not reloading triggers. It also reloads effects now.",
+  "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/507679145",
+  "assets_url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/507679145/assets",
   "immutable": false,
   "assets": [
     {
-      "created_at": "2026-11-07T16:28:09Z",
-      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.13/Loenn-v1.0.13-linux.AppImage",
+      "created_at": "2027-01-02T14:02:42Z",
+      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.14/Loenn-v1.0.14-linux.AppImage",
       "label": null,
-      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/721241282",
+      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/989989274",
       "content_type": "application/vnd.appimage",
       "size": 6400504,
-      "updated_at": "2026-11-07T16:28:14Z",
+      "updated_at": "2027-01-02T14:02:43Z",
       "uploader": {
         "gists_url": "https://api.github.com/users/Vexatos/gists{/gist_id}",
         "repos_url": "https://api.github.com/users/Vexatos/repos",
@@ -56,20 +56,20 @@
         "node_id": "MDQ6VXNlcjQxMzUwNjQ=",
         "organizations_url": "https://api.github.com/users/Vexatos/orgs"
       },
-      "name": "Loenn-v1.0.13-linux.AppImage",
-      "digest": "sha256:0a4d14449cec2fbd9314660d73a5f9b95ac90b1ed7bb3545ff98b62bd7bc0eff",
-      "id": 721241282,
+      "name": "Loenn-v1.0.14-linux.AppImage",
+      "digest": "sha256:f6d43f621d70485a3ed43d33e44435c46bf78765692adeb065d95b54cd14e61f",
+      "id": 989989274,
       "state": "uploaded",
-      "node_id": "RA_kwDOCvF_EM4q_UTC"
+      "node_id": "RA_kwDOCvF_EM47Agma"
     },
     {
-      "created_at": "2026-11-07T16:28:09Z",
-      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.13/Loenn-v1.0.13-linux.zip",
+      "created_at": "2027-01-02T14:02:41Z",
+      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.14/Loenn-v1.0.14-linux.zip",
       "label": null,
-      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/721241255",
+      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/989989224",
       "content_type": "application/zip",
-      "size": 713038,
-      "updated_at": "2026-11-07T16:28:14Z",
+      "size": 713660,
+      "updated_at": "2027-01-02T14:02:42Z",
       "uploader": {
         "gists_url": "https://api.github.com/users/Vexatos/gists{/gist_id}",
         "repos_url": "https://api.github.com/users/Vexatos/repos",
@@ -91,20 +91,20 @@
         "node_id": "MDQ6VXNlcjQxMzUwNjQ=",
         "organizations_url": "https://api.github.com/users/Vexatos/orgs"
       },
-      "name": "Loenn-v1.0.13-linux.zip",
-      "digest": "sha256:0a9a1d6b1c8ac28d5d45c056095d79fc35a34ee2adba39f3225b4178ccc9900c",
-      "id": 721241255,
+      "name": "Loenn-v1.0.14-linux.zip",
+      "digest": "sha256:2b98c8b7280d9d4dac16c0fe1f6ab3ae5baa95c1ff15e5e6e14326708e6265b8",
+      "id": 989989224,
       "state": "uploaded",
-      "node_id": "RA_kwDOCvF_EM4q_USn"
+      "node_id": "RA_kwDOCvF_EM47Aglo"
     },
     {
-      "created_at": "2026-11-07T16:28:07Z",
-      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.13/Loenn-v1.0.13-macos.app.zip",
+      "created_at": "2027-01-02T14:02:40Z",
+      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.14/Loenn-v1.0.14-macos.app.zip",
       "label": null,
-      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/721241209",
+      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/989989134",
       "content_type": "application/zip",
-      "size": 6988840,
-      "updated_at": "2026-11-07T16:28:14Z",
+      "size": 6989462,
+      "updated_at": "2027-01-02T14:02:41Z",
       "uploader": {
         "gists_url": "https://api.github.com/users/Vexatos/gists{/gist_id}",
         "repos_url": "https://api.github.com/users/Vexatos/repos",
@@ -126,20 +126,20 @@
         "node_id": "MDQ6VXNlcjQxMzUwNjQ=",
         "organizations_url": "https://api.github.com/users/Vexatos/orgs"
       },
-      "name": "Loenn-v1.0.13-macos.app.zip",
-      "digest": "sha256:b357bd8b3b060e91c56f315ce853762cac4f17559cbc9ac709b1c771cb3d8adc",
-      "id": 721241209,
+      "name": "Loenn-v1.0.14-macos.app.zip",
+      "digest": "sha256:59c21beab613e65e6d51c7bf5d521e8eed8c68362ec126b4a9d890417ffa6761",
+      "id": 989989134,
       "state": "uploaded",
-      "node_id": "RA_kwDOCvF_EM4q_UR5"
+      "node_id": "RA_kwDOCvF_EM47AgkO"
     },
     {
-      "created_at": "2026-11-07T16:28:05Z",
-      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.13/Loenn-v1.0.13-windows.zip",
+      "created_at": "2027-01-02T14:02:38Z",
+      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.14/Loenn-v1.0.14-windows.zip",
       "label": null,
-      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/721241114",
+      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/989988988",
       "content_type": "application/zip",
-      "size": 7440105,
-      "updated_at": "2026-11-07T16:28:14Z",
+      "size": 7440767,
+      "updated_at": "2027-01-02T14:02:40Z",
       "uploader": {
         "gists_url": "https://api.github.com/users/Vexatos/gists{/gist_id}",
         "repos_url": "https://api.github.com/users/Vexatos/repos",
@@ -161,20 +161,20 @@
         "node_id": "MDQ6VXNlcjQxMzUwNjQ=",
         "organizations_url": "https://api.github.com/users/Vexatos/orgs"
       },
-      "name": "Loenn-v1.0.13-windows.zip",
-      "digest": "sha256:7fa5e43a1dc5c4bd31cdf3dca76b08a5a13809d658f8b6d3d02f1b173758ce46",
-      "id": 721241114,
+      "name": "Loenn-v1.0.14-windows.zip",
+      "digest": "sha256:493ea23e580a2cb4d585e1af1b6f2c895be1bb9042404d11525c51de3a3708b8",
+      "id": 989988988,
       "state": "uploaded",
-      "node_id": "RA_kwDOCvF_EM4q_UQa"
+      "node_id": "RA_kwDOCvF_EM47Agh8"
     },
     {
-      "created_at": "2026-11-07T16:28:11Z",
-      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.13/Loenn-v1.0.13.love",
+      "created_at": "2027-01-02T14:02:43Z",
+      "browser_download_url": "https://github.com/CelestialCartographers/Loenn/releases/download/v1.0.14/Loenn-v1.0.14.love",
       "label": null,
-      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/721241363",
+      "url": "https://api.github.com/repos/CelestialCartographers/Loenn/releases/assets/989989402",
       "content_type": "application/x-love-game",
-      "size": 779918,
-      "updated_at": "2026-11-07T16:28:14Z",
+      "size": 780601,
+      "updated_at": "2027-01-02T14:02:45Z",
       "uploader": {
         "gists_url": "https://api.github.com/users/Vexatos/gists{/gist_id}",
         "repos_url": "https://api.github.com/users/Vexatos/repos",
@@ -196,23 +196,23 @@
         "node_id": "MDQ6VXNlcjQxMzUwNjQ=",
         "organizations_url": "https://api.github.com/users/Vexatos/orgs"
       },
-      "name": "Loenn-v1.0.13.love",
-      "digest": "sha256:7532f01040d593edfb059331781d56865ac11a22e0eead0a9e307ec1fce95e80",
-      "id": 721241363,
+      "name": "Loenn-v1.0.14.love",
+      "digest": "sha256:1b6555cf8bdfe161ba8a7f1c17324a516aa099e360d36ccf1e37ec2961e090fd",
+      "id": 989989402,
       "state": "uploaded",
-      "node_id": "RA_kwDOCvF_EM4q_UUT"
+      "node_id": "RA_kwDOCvF_EM47Agoa"
     }
   ],
-  "updated_at": "2026-11-07T16:28:14Z",
+  "updated_at": "2027-01-02T14:02:45Z",
   "prerelease": false,
-  "html_url": "https://github.com/CelestialCartographers/Loenn/releases/tag/v1.0.13",
+  "html_url": "https://github.com/CelestialCartographers/Loenn/releases/tag/v1.0.14",
   "target_commitish": "master",
   "draft": false,
-  "zipball_url": "https://api.github.com/repos/CelestialCartographers/Loenn/zipball/v1.0.13",
-  "name": "Lönn - 1.0.13",
-  "upload_url": "https://uploads.github.com/repos/CelestialCartographers/Loenn/releases/437693051/assets{?name,label}",
-  "id": 437693051,
-  "published_at": "2026-11-07T16:27:57Z",
-  "tarball_url": "https://api.github.com/repos/CelestialCartographers/Loenn/tarball/v1.0.13",
-  "node_id": "RE_kwDOCvF_EM4aFqp7"
+  "zipball_url": "https://api.github.com/repos/CelestialCartographers/Loenn/zipball/v1.0.14",
+  "name": "Lönn - 1.0.14",
+  "upload_url": "https://uploads.github.com/repos/CelestialCartographers/Loenn/releases/507679145/assets{?name,label}",
+  "id": 507679145,
+  "published_at": "2027-01-02T14:02:31Z",
+  "tarball_url": "https://api.github.com/repos/CelestialCartographers/Loenn/tarball/v1.0.14",
+  "node_id": "RE_kwDOCvF_EM4eQpGp"
 }
